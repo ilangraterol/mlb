@@ -38,8 +38,11 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'corsheaders',
+    "rest_framework",
     'mlb'
 ]
+# To generate requirements.txt, run this command in terminal:
+# pip freeze > requirements.txt
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
