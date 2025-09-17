@@ -1,0 +1,55 @@
+{
+    "copyright": "Copyright 2025 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+    "people": [
+        {
+            "id": 621345,
+            "fullName": "A.J. Minter",
+            "link": "/api/v1/people/621345",
+            "firstName": "Alex",
+            "lastName": "Minter",
+            "primaryNumber": "33",
+            "birthDate": "1993-09-02",
+            "currentAge": 32,
+            "birthCity": "Tyler",
+            "birthStateProvince": "TX",
+            "birthCountry": "USA",
+            "height": "6' 0\"",
+            "weight": 215,
+            "active": true,
+            "primaryPosition": {
+                "code": "1",
+                "name": "Pitcher",
+                "type": "Pitcher",
+                "abbreviation": "P"
+            },
+            "useName": "A.J.",
+            "useLastName": "Minter",
+            "middleName": "Jordan",
+            "boxscoreName": "Minter",
+            "nickName": "Mint",
+            "gender": "M",
+            "isPlayer": true,
+            "isVerified": true,
+            "draftYear": 2015,
+            "mlbDebutDate": "2017-08-23",
+            "batSide": {
+                "code": "L",
+                "description": "Left"
+            },
+            "pitchHand": {
+                "code": "L",
+                "description": "Left"
+            },
+            "nameFirstLast": "A.J. Minter",
+            "nameSlug": "a-j-minter-621345",
+            "firstLastName": "A.J. Minter",
+            "lastFirstName": "Minter, A.J.",
+            "lastInitName": "Minter, A",
+            "initLastName": "A Minter",
+            "fullFMLName": "Alex Jordan Minter",
+            "fullLFMName": "Minter, Alex Jordan",
+            "strikeZoneTop": 3.371,
+            "strikeZoneBottom": 1.535
+        }
+    ]
+}

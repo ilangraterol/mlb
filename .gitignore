@@ -1,0 +1,81 @@
+# =========================
+# ⚙️ Python / Django
+# =========================
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Entornos virtuales
+env/
+venv/
+ENV/
+.env
+*.env
+
+# Archivos de base de datos locales
+*.sqlite3
+db.sqlite3
+
+# Archivos de migraciones compiladas
+migrations/__pycache__/
+*/migrations/__pycache__/
+
+# Archivos de logs
+*.log
+
+# Archivos de cobertura / pruebas
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.hypothesis/
+
+# Archivos estáticos/media generados
+staticfiles/
+media/
+
+# =========================
+# ⚙️ Node / React °
+# =========================
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds de producción
+build/
+dist/
+.cache/
+.next/
+out/
+
+# Archivos de pruebas / cobertura
+coverage/
+jest/
+.vscode/
+.idea/
+
+# Archivos de configuración locales
+*.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# =========================
+# ⚙️ Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =========================
+# ⚙️ Git / Otros
+# =========================
+*.swp
+*.swo
